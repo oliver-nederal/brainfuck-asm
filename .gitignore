@@ -1,5 +1,6 @@
 /build
 brainfuck
+/bf
 brainfuck_old.s
 bytecode.o
 /tests/__pycache__
